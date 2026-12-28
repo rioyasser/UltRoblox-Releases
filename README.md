@@ -1,9 +1,13 @@
 # UltRoblox
 
-A desktop companion for Roblox built with **Tauri v2** (Rust and React), focused on multi-account workflows, friend tracking, game discovery, and UI customization.
+A desktop companion for Roblox built with **Tauri v2** (Rust and React), focused on multi-account workflows, friend tracking, game discovery, automation tools, and UI customization.
 
 ## Key Features
 
+- **Automation & FastFlags**
+  - Built-in **Auto Clicker** for quick in-game clicking.
+  - **Macro** support to record and replay repetitive actions effortlessly.
+  - **FastFlags** management to tweak Roblox performance and client settings.
 - **Friends & Profile Hub**
   - Browse Friends, Pinned accounts, and Search with instant status indicators (In Game, Online, Offline).
   - Fixed horizontal profile action bar for quick actions: Pin, Copy ID, Roblox.com, Join Game, Join with ALT.
