@@ -32,4 +32,3 @@ A desktop companion for Roblox built with **Tauri v2** (Rust and React), focused
 - **Desktop Shell:** Tauri v2 (Rust)
 - **Frontend:** React
 - **Installer:** NSIS (`setup.exe`)
-- 
